@@ -1,0 +1,8 @@
+streamlit
+numpy
+pandas
+plotly
+Pillow
+scikit-learn
+xgboost
+lightgbm
